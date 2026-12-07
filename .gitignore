@@ -1,0 +1,15 @@
+# Large raw TCGA-BRCA data files (exceed GitHub 100 MB limit)
+TCGA-BRCA.star_tpm.tsv
+TCGA-BRCA.gene-level_ascat2.tsv
+TCGA-BRCA.somaticmutation_wxs.tsv
+TCGA-BRCA.*.tsv
+*.tsv.gz
+data_clinical_patient.txt
+DDRscores.txt
+ESTIMATE_2.txt
+
+# Python cache & OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
